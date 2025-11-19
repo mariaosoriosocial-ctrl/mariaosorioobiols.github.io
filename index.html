@@ -1,140 +1,165 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Maria Osorio Obiols</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maria Osorio Obiols</title>
 
-    <style>
-        body {
-            margin: 0;
-            font-family: 'Arial', sans-serif;
-            background-color: #F4F4F4; /* fondo profesional */
-            color: #1A1A1A; /* letras oscuras que contrastan */
-        }
+  <style>
+    /* Reset básico */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-        /* Encabezado */
-        header {
-            background: #2C3E50; /* color serio y profesional */
-            padding: 60px 20px;
-            text-align: center;
-            color: #ffffff;
-        }
+    body {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      background-color: #FAFAFA; /* fondo minimalista */
+      color: #111111; /* texto oscuro */
+      line-height: 1.6;
+    }
 
-        header h1 {
-            margin: 0;
-            font-size: 40px;
-            font-weight: 700;
-        }
+    /* Encabezado */
+    header {
+      background: #FFFFFF;
+      padding: 80px 20px;
+      text-align: center;
+      border-bottom: 1px solid #E0E0E0;
+    }
 
-        header p {
-            margin-top: 10px;
-            font-size: 18px;
-        }
+    header h1 {
+      font-size: 42px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
 
-        /* Secciones */
-        section {
-            max-width: 900px;
-            margin: auto;
-            padding: 40px 20px;
-        }
+    header p {
+      font-size: 18px;
+      color: #555555;
+    }
 
-        h2 {
-            font-size: 28px;
-            margin-bottom: 15px;
-            color: #2C3E50;
-        }
+    /* Secciones */
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 60px 20px;
+    }
 
-        p {
-            line-height: 1.6;
-        }
+    h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #111111;
+      border-left: 4px solid #FF6F61;
+      padding-left: 10px;
+    }
 
-        /* Servicios */
-        .servicio {
-            background: #ffffff;
-            padding: 20px;
-            border-radius: 8px;
-            border: 1px solid #D1D1D1;
-            margin-bottom: 20px;
-        }
+    /* Servicios */
+    .servicio {
+      background: #FFFFFF;
+      padding: 25px 20px;
+      border-radius: 10px;
+      border: 1px solid #E0E0E0;
+      margin-bottom: 20px;
+      transition: transform 0.3s;
+    }
 
-        /* Botones */
-        .btn {
-            display: inline-block;
-            background: #2C3E50;
-            color: #ffffff;
-            padding: 12px 24px;
-            border-radius: 6px;
-            text-decoration: none;
-            margin-top: 15px;
-        }
+    .servicio:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
 
-        footer {
-            text-align: center;
-            padding: 30px;
-            background: #2C3E50;
-            color: #ffffff;
-        }
+    .servicio h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      color: #FF6F61;
+    }
 
-        footer p, footer a {
-            margin: 5px 0;
-            color: #ffffff;
-            text-decoration: none;
-        }
+    /* Botón de contacto */
+    .btn {
+      display: inline-block;
+      background: #FF6F61;
+      color: #FFFFFF;
+      padding: 12px 28px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
 
-        footer a:hover {
-            text-decoration: underline;
-        }
-    </style>
+    .btn:hover {
+      background: #E65C50;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background: #FFFFFF;
+      border-top: 1px solid #E0E0E0;
+      color: #555555;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #FF6F61;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
-    <h1>Maria Osorio Obiols</h1>
-    <p>Publicidad · Marketing · Creadora de Contenido</p>
+  <h1>Maria Osorio Obiols</h1>
+  <p>Publicidad · Marketing · Creadora de Contenido</p>
 </header>
 
 <section id="sobre">
-    <h2>Sobre mi</h2>
-    <p>
-        Soy Maria, profesional en marketing y publicidad especializada en contenido visual para marcas. 
-        Mi objetivo es crear estrategias efectivas y contenido atractivo que conecte con la audiencia y potencie la imagen de cada marca.
-    </p>
+  <h2>Sobre mi</h2>
+  <p>
+    Hola, soy Maria, profesional en publicidad y marketing digital. 
+    Me especializo en crear contenido estratégico y visual que conecta con la audiencia y potencia la identidad de marca. 
+    Me apasiona diseñar estrategias efectivas y contenido atractivo que ayuden a las marcas a crecer en redes sociales de forma profesional y estética.
+  </p>
 </section>
 
 <section id="servicios">
-    <h2>Servicios</h2>
+  <h2>Servicios</h2>
 
-    <div class="servicio">
-        <h3>Estrategia de Marketing</h3>
-        <p>Planes de contenido, calendarios editoriales y crecimiento digital para marcas.</p>
-    </div>
+  <div class="servicio">
+    <h3>Estrategia de Marketing</h3>
+    <p>Planes de contenido, calendarios editoriales y crecimiento digital para marcas.</p>
+  </div>
 
-    <div class="servicio">
-        <h3>Creacion de Contenido</h3>
-        <p>Videos, textos y contenido visual alineado con la identidad de la marca.</p>
-    </div>
+  <div class="servicio">
+    <h3>Creacion de Contenido</h3>
+    <p>Videos, textos y contenido visual alineado con la identidad de la marca.</p>
+  </div>
 
-    <div class="servicio">
-        <h3>Publicidad Digital</h3>
-        <p>Campañas en redes sociales, segmentación, optimización y diseño de creatividades.</p>
-    </div>
+  <div class="servicio">
+    <h3>Publicidad Digital</h3>
+    <p>Campañas en redes sociales, segmentación, optimización y diseño de creatividades.</p>
+  </div>
 </section>
 
 <section id="contacto">
-    <h2>Contacto</h2>
-    <p>Puedes escribirme por email o encontrarme en mis redes:</p>
-    <p><strong>Email:</strong> maria.osorio.social@gmail.com</p>
-    <p><strong>Instagram:</strong> <a href="https://instagram.com/maria_osoriooooo">@maria_osoriooooo</a></p>
-    <p><strong>TikTok:</strong> <a href="https://tiktok.com/@maria_osorio_social">@maria_osorio_social</a></p>
+  <h2>Contacto</h2>
+  <p>Puedes escribirme por email o encontrarme en mis redes:</p>
+  <p><strong>Email:</strong> maria.osorio.social@gmail.com</p>
+  <p><strong>Instagram:</strong> <a href="https://instagram.com/maria_osoriooooo">@maria_osoriooooo</a></p>
+  <p><strong>TikTok:</strong> <a href="https://tiktok.com/@maria_osorio_social">@maria_osorio_social</a></p>
 
-    <a class="btn" href="mailto:maria.osorio.social@gmail.com">Enviar email</a>
+  <a class="btn" href="mailto:maria.osorio.social@gmail.com">Enviar email</a>
 </section>
 
 <footer>
-    <p>© 2025 Maria Osorio Obiols</p>
-    <p>mariaosorioobiols.github.io</p>
+  <p>© 2025 Maria Osorio Obiols</p>
+  <p>mariaosorioobiols.github.io</p>
 </footer>
 
 </body>
